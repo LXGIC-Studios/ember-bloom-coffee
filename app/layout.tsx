@@ -30,7 +30,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${playfair.variable} ${lato.variable}`}>
-      <body className="font-sans bg-cream text-brown antialiased">
+      <body className="font-sans bg-white text-black antialiased">
         <Navbar />
         <main>{children}</main>
         <Footer />

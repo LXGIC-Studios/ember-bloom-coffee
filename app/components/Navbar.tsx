@@ -14,28 +14,26 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-brown/10">
-      <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <Link href="/" className="font-serif text-2xl tracking-tight text-brown">
-          Ember <span className="text-terracotta">&</span> Bloom
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-black">
+      <div className="max-w-7xl mx-auto px-8 py-6 flex items-center justify-between">
+        <Link href="/" className="font-serif text-2xl tracking-tight text-white">
+          EMBER <span className="text-terracotta">&</span> BLOOM
         </Link>
 
-        {/* Desktop */}
-        <div className="hidden md:flex gap-8">
+        <div className="hidden md:flex gap-10">
           {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className="text-sm tracking-widest uppercase text-brown-light hover:text-terracotta transition-colors"
+              className="text-xs tracking-[0.25em] uppercase text-white/70 hover:text-terracotta transition-colors"
             >
               {l.label}
             </Link>
           ))}
         </div>
 
-        {/* Mobile toggle */}
         <button
-          className="md:hidden text-brown"
+          className="md:hidden text-white"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
@@ -49,15 +47,14 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile menu */}
       {open && (
-        <div className="md:hidden bg-cream border-t border-brown/10 px-6 py-4 space-y-3">
+        <div className="md:hidden bg-black border-t border-white/10 px-8 py-6 space-y-4">
           {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
-              className="block text-sm tracking-widest uppercase text-brown-light hover:text-terracotta"
+              className="block text-xs tracking-[0.25em] uppercase text-white/70 hover:text-terracotta"
             >
               {l.label}
             </Link>

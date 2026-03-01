@@ -6,12 +6,12 @@ interface MenuItemProps {
 
 export default function MenuItem({ name, description, price }: MenuItemProps) {
   return (
-    <div className="flex justify-between items-start gap-4 py-4 border-b border-brown/10 last:border-0">
+    <div className="flex justify-between items-baseline gap-4 py-5 border-b border-black/10 last:border-0">
       <div>
-        <h3 className="font-serif text-lg text-brown">{name}</h3>
-        <p className="text-sm text-brown-light mt-1">{description}</p>
+        <h3 className="font-serif text-lg text-black">{name}</h3>
+        <p className="text-sm text-gray mt-1">{description}</p>
       </div>
-      <span className="text-terracotta font-serif text-lg shrink-0">{price}</span>
+      <span className="text-black font-serif text-lg shrink-0">{price}</span>
     </div>
   );
 }
