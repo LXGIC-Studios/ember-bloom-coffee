@@ -3,7 +3,7 @@ import MenuItem from "../components/MenuItem";
 
 export const metadata: Metadata = {
   title: "Menu | Ember & Bloom Coffee",
-  description: "Explore our craft coffee menu -- espresso drinks, brewed coffee, tea, pastries, and seasonal specials.",
+  description: "Explore our craft coffee menu — espresso drinks, brewed coffee, tea, pastries, and seasonal specials.",
 };
 
 const menu = {
@@ -42,23 +42,23 @@ const menu = {
 
 export default function MenuPage() {
   return (
-    <div className="pt-16 pb-24 px-8">
+    <div className="pt-20 pb-40 px-8">
       <div className="max-w-7xl mx-auto">
         {/* Asymmetric header */}
-        <div className="mb-20 max-w-2xl">
-          <p className="text-xs tracking-[0.3em] uppercase text-gray mb-6">Our Menu</p>
-          <h1 className="font-serif text-6xl md:text-8xl leading-[0.9] mb-6">
+        <div className="mb-28 max-w-2xl">
+          <p className="text-[10px] tracking-[0.35em] uppercase text-gray mb-8">Our Menu</p>
+          <h1 className="font-serif text-6xl md:text-8xl leading-[0.85] tracking-tight mb-8">
             What We
             <br />
             <span className="ml-12">Serve</span>
           </h1>
-          <p className="text-gray">Crafted with care, poured with purpose.</p>
+          <p className="text-gray text-[15px]">Crafted with care, poured with purpose.</p>
         </div>
 
         <div className="max-w-3xl">
           {Object.entries(menu).map(([category, items]) => (
-            <div key={category} className="mb-16">
-              <h2 className="font-serif text-3xl md:text-4xl mb-8 border-b border-black pb-4">{category}</h2>
+            <div key={category} className="mb-20">
+              <h2 className="font-serif text-3xl md:text-4xl mb-10 pb-5 border-b border-black/[0.08] tracking-tight">{category}</h2>
               <div>
                 {items.map((item, i) => (
                   <MenuItem key={i} {...item} />

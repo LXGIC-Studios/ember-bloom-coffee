@@ -16,5 +16,25 @@ html {
 }
 
 body {
-  padding-top: 80px;
+  padding-top: 72px;
+}
+
+/* Premium selection color */
+::selection {
+  background: var(--color-terracotta);
+  color: white;
+}
+
+/* Elegant scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
 }

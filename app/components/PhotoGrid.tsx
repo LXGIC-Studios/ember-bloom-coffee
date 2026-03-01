@@ -11,19 +11,18 @@ const photos = [
 
 export default function PhotoGrid() {
   return (
-    <section className="py-24 px-8">
+    <section className="py-40 px-8">
       <div className="max-w-7xl mx-auto">
-        <h2 className="font-serif text-5xl md:text-7xl mb-4">
+        <h2 className="font-serif text-5xl md:text-7xl tracking-tight mb-4">
           Moments
         </h2>
-        <p className="text-gray text-sm tracking-[0.2em] uppercase mb-16">@emberandbloom</p>
+        <p className="text-gray text-[10px] tracking-[0.35em] uppercase mb-20">@emberandbloom</p>
 
-        {/* Masonry-style overlapping grid */}
-        <div className="columns-2 md:columns-3 gap-4 space-y-4">
+        <div className="columns-2 md:columns-3 gap-5 space-y-5">
           {photos.map((p, i) => (
             <div
               key={i}
-              className={`relative overflow-hidden break-inside-avoid group ${
+              className={`relative overflow-hidden break-inside-avoid group cursor-pointer ${
                 p.tall ? "aspect-[3/4]" : "aspect-square"
               }`}
             >
@@ -31,7 +30,7 @@ export default function PhotoGrid() {
                 src={p.src}
                 alt={p.alt}
                 fill
-                className="object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                className="object-cover grayscale group-hover:grayscale-0 group-hover:scale-[1.02] transition-all duration-700"
                 sizes="(max-width:768px) 50vw, 33vw"
               />
             </div>
