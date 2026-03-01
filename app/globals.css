@@ -3,7 +3,7 @@
 @theme {
   --color-black: #000000;
   --color-white: #ffffff;
-  --color-terracotta: #c4663a;
+  --color-terracotta: #C4704B;
   --color-gray: #888888;
   --color-gray-dark: #1a1a1a;
   --color-gray-light: #e5e5e5;
@@ -13,10 +13,6 @@
 
 html {
   scroll-behavior: smooth;
-}
-
-body {
-  padding-top: 72px;
 }
 
 /* Premium selection color */
@@ -38,3 +34,64 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #999;
 }
+
+/* Fade-in animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 1s ease-out both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.2s ease-out both;
+}
+
+.animate-slide-left {
+  animation: slideInLeft 1s ease-out both;
+}
+
+.animate-slide-right {
+  animation: slideInRight 1s ease-out both;
+}
+
+.delay-200 { animation-delay: 0.2s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-800 { animation-delay: 0.8s; }
+.delay-1000 { animation-delay: 1s; }
