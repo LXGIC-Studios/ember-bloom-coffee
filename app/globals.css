@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #faf7f2;
+  --color-brown: #2c1810;
+  --color-terracotta: #c4663a;
+  --color-gold: #c9a84c;
+  --color-brown-light: #5c3d2e;
+  --font-sans: var(--font-lato), system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+}
