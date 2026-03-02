@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Lato } from "next/font/google";
 import "./globals.css";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -18,22 +16,15 @@ const lato = Lato({
 });
 
 export const metadata: Metadata = {
-  title: "Ember & Bloom Coffee | Craft Coffee Shop",
-  description:
-    "Craft coffee made with care. Single-origin espresso, artisan pastries, and a warm neighborhood vibe. Visit us at 412 Magnolia Street.",
+  title: "Ember & Bloom | Craft Coffee, Made with Care",
+  description: "From our first roast in a garage to our home on Magnolia Street. Craft coffee, made with care.",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${playfair.variable} ${lato.variable}`}>
-      <body className="font-sans bg-white text-black antialiased">
-        <Navbar />
-        <main>{children}</main>
-        <Footer />
+      <body className="font-[family-name:var(--font-lato)] antialiased">
+        {children}
       </body>
     </html>
   );
