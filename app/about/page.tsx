@@ -25,7 +25,7 @@ export default function AboutPage() {
             </p>
             <p>
               By 2020, friends were lining up. By 2021, a small storefront on Magnolia Street became home.
-              Ember &amp; Bloom was never meant to be a chain or a brand&mdash;it was meant to be a place where
+              Ember &amp; Bloom was never meant to be a chain or a brand. It was meant to be a place where
               the coffee was honest, the people were kind, and every cup told a story about where it came from.
             </p>
             <p>

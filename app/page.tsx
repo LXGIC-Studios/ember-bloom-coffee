@@ -89,7 +89,7 @@ export default function Home() {
                 &ldquo;{t.quote}&rdquo;
               </blockquote>
               <p className="text-sm tracking-widest uppercase text-brown/50 mb-8">
-                &mdash; {t.author}
+                , {t.author}
               </p>
               {i < testimonials.length - 1 && (
                 <div className="w-[60px] h-px bg-terracotta mx-auto mb-8" />
@@ -119,9 +119,9 @@ export default function Home() {
           <div className="text-center md:text-left">
             <h3 className="font-[family-name:var(--font-playfair)] text-2xl mb-6">Hours</h3>
             <div className="space-y-2 text-sm text-brown/70">
-              <p>Monday &ndash; Friday: 6am &ndash; 6pm</p>
-              <p>Saturday: 7am &ndash; 7pm</p>
-              <p>Sunday: 8am &ndash; 4pm</p>
+              <p>Monday  to Friday: 6am  to 6pm</p>
+              <p>Saturday: 7am  to 7pm</p>
+              <p>Sunday: 8am  to 4pm</p>
             </div>
           </div>
           <div className="text-center md:text-left">

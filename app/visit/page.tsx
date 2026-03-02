@@ -17,9 +17,9 @@ export default function VisitPage() {
             <div>
               <h2 className="font-[family-name:var(--font-playfair)] text-2xl mb-6">Hours</h2>
               <div className="space-y-2 text-sm text-brown/70">
-                <p>Monday &ndash; Friday: 6am &ndash; 6pm</p>
-                <p>Saturday: 7am &ndash; 7pm</p>
-                <p>Sunday: 8am &ndash; 4pm</p>
+                <p>Monday  to Friday: 6am  to 6pm</p>
+                <p>Saturday: 7am  to 7pm</p>
+                <p>Sunday: 8am  to 4pm</p>
               </div>
             </div>
             <div>
